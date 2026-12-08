@@ -164,6 +164,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/260701_vines/";
+            },},{id: "news-i-am-joining-the-ieee-robotics-and-automation-letters-editorial-team",
+          title: 'I am joining the IEEE Robotics and Automation Letters Editorial Team',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/260929_ae_ral/";
+            },},{id: "news-i-will-be-serving-a-second-term-in-the-equality-diversity-and-inclusion-group-of-my-school",
+          title: 'I will be serving a second term in the Equality, Diversity, and Inclusion...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/261125_elec_edi/";
             },},{
         id: 'social-email',
         title: 'email',
